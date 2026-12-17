@@ -88,8 +88,8 @@ The client filters habits by nickname, but anyone with the public site and anon 
 4. Select branch `main` and folder `/ (root)`, then save.
 5. Wait for the Pages deployment workflow to complete and open its published URL.
 
-**Live application:** _Add the GitHub Pages URL after deployment._  
-**Repository:** _Add the repository URL after creation._
+**Live application:** [https://abwslm.github.io/final-exam-abaev/](https://abwslm.github.io/final-exam-abaev/)  
+**Repository:** [https://github.com/abwslm/final-exam-abaev](https://github.com/abwslm/final-exam-abaev)
 
 There is no build command. Keep `index.html`, `style.css`, `app.js`, `logic.js`, and `translations.js` at the root.
 
@@ -127,3 +127,4 @@ Example prompts used to guide implementation:
 ## Suggested exam commit sequence
 
 Make genuine commits as work progresses; do not create commits that misrepresent work. Suggested milestones: initial structure and README; responsive HTML; Minimal Light CSS; habit management; weekend streak logic; Supabase integration; translations; self-tests and final improvements. For the teacher's later change request, test the change and use a commit message beginning `CHANGE:`.
+
