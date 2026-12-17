@@ -26,6 +26,7 @@ HTML5, CSS3, vanilla JavaScript, Supabase JavaScript CDN, GitHub Pages.
 - Supabase persistence when configured; localStorage demo mode when it is not.
 - Browser-based business logic self-tests in `tests.html`.
 - Responsive sidebar and mobile navigation.
+- 3D Interactive Minimalism styling with pointer-reactive depth, soft specular highlights, and reduced-motion support.
 
 ## Screenshots
 
@@ -127,4 +128,3 @@ Example prompts used to guide implementation:
 ## Suggested exam commit sequence
 
 Make genuine commits as work progresses; do not create commits that misrepresent work. Suggested milestones: initial structure and README; responsive HTML; Minimal Light CSS; habit management; weekend streak logic; Supabase integration; translations; self-tests and final improvements. For the teacher's later change request, test the change and use a commit message beginning `CHANGE:`.
-

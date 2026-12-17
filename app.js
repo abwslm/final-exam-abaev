@@ -32,3 +32,22 @@ init();
 
 
 
+
+/* Pointer-driven 3D highlight. Purely decorative; never changes app data. */
+(function(){
+ const selector='.stat-card,.panel,.habit-card,.welcome-card';
+ const finePointer=window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+ if(!finePointer)return;
+ document.addEventListener('pointermove',event=>{
+  const card=event.target.closest(selector);if(!card)return;
+  const rect=card.getBoundingClientRect(),x=(event.clientX-rect.left)/rect.width,y=(event.clientY-rect.top)/rect.height;
+  card.style.setProperty('--tilt-x',`${((x-.5)*5).toFixed(2)}deg`);
+  card.style.setProperty('--tilt-y',`${((.5-y)*5).toFixed(2)}deg`);
+  card.style.setProperty('--shine-x',`${(x*100).toFixed(1)}%`);
+  card.style.setProperty('--shine-y',`${(y*100).toFixed(1)}%`);
+ });
+ document.addEventListener('pointerout',event=>{
+  const card=event.target.closest(selector);if(!card||card.contains(event.relatedTarget))return;
+  card.style.removeProperty('--tilt-x');card.style.removeProperty('--tilt-y');
+ });
+})();
